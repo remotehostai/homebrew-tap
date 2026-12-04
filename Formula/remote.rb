@@ -1,31 +1,31 @@
-# remote 2.0.25, written by clients/remote/npm/channels.ts in
+# remote 2.0.29, written by clients/remote/npm/channels.ts in
 # remotehostai's monorepo (REM-6888). The next release rewrites it: change the
 # generator, not this file.
 class Remote < Formula
   desc "RemoteHost's command-line interface: remote, and rh for short"
   homepage "https://remotehost.ai"
-  version "2.0.25"
+  version "2.0.29"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@remotehost/cli-darwin-arm64/-/cli-darwin-arm64-2.0.25.tgz"
-      sha256 "1fa162092dfeb5890e4dedc70cd0af645dbccccd821936ed6b3a64a91fc88c81"
+      url "https://registry.npmjs.org/@remotehost/cli-darwin-arm64/-/cli-darwin-arm64-2.0.29.tgz"
+      sha256 "1b5a951cca3bfbfb076c97c104f78b5ae6bbaafc3f396354827b8a575247a2a2"
     end
     on_intel do
-      url "https://registry.npmjs.org/@remotehost/cli-darwin-x64/-/cli-darwin-x64-2.0.25.tgz"
-      sha256 "d91146457824289368e09a2ccc9eab0f1b8bcd563b3dfb8bffc1464076d7cee7"
+      url "https://registry.npmjs.org/@remotehost/cli-darwin-x64/-/cli-darwin-x64-2.0.29.tgz"
+      sha256 "8f273c5abf46335a42a9331e1a431c0c8b01590a1600d77249817fdbcc89605f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://registry.npmjs.org/@remotehost/cli-linux-x64/-/cli-linux-x64-2.0.25.tgz"
-      sha256 "1b8f36364dea168aebdc9b7519c081af8c43813a1f9fef58a5ee9f64f783c3fd"
+      url "https://registry.npmjs.org/@remotehost/cli-linux-x64/-/cli-linux-x64-2.0.29.tgz"
+      sha256 "1b3802e32571727f8066d37c6fe547be2e00904c3e734cb3582d9d9842027827"
     end
     on_arm do
-      url "https://registry.npmjs.org/@remotehost/cli-linux-arm64/-/cli-linux-arm64-2.0.25.tgz"
-      sha256 "de1329899f02a22b86cf1c63e2ef29b5117c5401cde59a11405a2cab8c81bc88"
+      url "https://registry.npmjs.org/@remotehost/cli-linux-arm64/-/cli-linux-arm64-2.0.29.tgz"
+      sha256 "53748704d7672f232250487731784ef0dc7c1d94cd1a0a0b269cbdb0e663d71c"
     end
   end
 
